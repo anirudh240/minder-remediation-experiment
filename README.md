@@ -16,7 +16,7 @@ when I turned secret scanning off,  MINDER put it back on within moments. thats 
 i feel like secret scanning is the simplest case since it's one toggle. it made me think about remediations that do more like opening a PR that adds files, where you want to see the change before it's applied. thats what i'd  like to work on = showing what a remediation will change and letting the user approve it first.
 
 
-#MY DEMO 
+# MY DEMO 
 
 
 https://github.com/user-attachments/assets/33c7ee54-7b10-40b5-9d80-cd0f503cba0b
